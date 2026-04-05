@@ -1,0 +1,38 @@
+{
+  "model_name": "MobileNetV2 + PlantVillage (demo metrics)",
+  "generated_note": "Replace by running model/train_mobilenetv2.py after training; values below are illustrative for UI demo.",
+  "accuracy": 0.912,
+  "macro_precision": 0.887,
+  "macro_recall": 0.901,
+  "macro_f1": 0.893,
+  "class_names": [
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Bacterial_spot",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Tomato___Healthy",
+    "Potato___Healthy"
+  ],
+  "per_class": {
+    "Tomato___Early_blight": {"precision": 0.91, "recall": 0.89, "f1": 0.9},
+    "Tomato___Late_blight": {"precision": 0.88, "recall": 0.9, "f1": 0.89},
+    "Tomato___Leaf_Mold": {"precision": 0.86, "recall": 0.84, "f1": 0.85},
+    "Tomato___Bacterial_spot": {"precision": 0.9, "recall": 0.87, "f1": 0.88},
+    "Potato___Early_blight": {"precision": 0.89, "recall": 0.91, "f1": 0.9},
+    "Potato___Late_blight": {"precision": 0.87, "recall": 0.88, "f1": 0.875},
+    "Tomato___Healthy": {"precision": 0.95, "recall": 0.96, "f1": 0.955},
+    "Potato___Healthy": {"precision": 0.94, "recall": 0.93, "f1": 0.935}
+  },
+  "confusion_matrix": [
+    [42, 2, 1, 0, 0, 0, 1, 0],
+    [1, 45, 0, 1, 0, 2, 0, 0],
+    [0, 0, 38, 2, 0, 0, 1, 0],
+    [1, 0, 3, 40, 0, 0, 0, 0],
+    [0, 1, 0, 0, 41, 2, 0, 0],
+    [0, 2, 0, 0, 1, 39, 0, 0],
+    [0, 0, 0, 0, 0, 0, 48, 1],
+    [0, 0, 0, 0, 0, 0, 2, 46]
+  ]
+}

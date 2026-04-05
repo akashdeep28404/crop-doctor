@@ -1,0 +1,50 @@
+{
+  "aphids": {
+    "treatment": {
+      "en": "Blast small colonies with water and encourage beneficial insects (ladybugs).",
+      "hi": "छोटे समूहों पर पानी का छिड़काव करें और लाभकारी कीड़ों को बढ़ावा दें।",
+      "pa": "ਛੋਟੇ ਝੁੰਡਾਂ ਉੱਤੇ ਪਾਣੀ ਦਾ ਛਿੜਕਾਅ ਕਰੋ ਅਤੇ ਫਾਇਦੇਮੰਦ ਕੀੜਿਆਂ ਨੂੰ ਉਤਸ਼ਾਹਿਤ ਕਰੋ।"
+    },
+    "pesticide": {
+      "en": "Neem oil or insecticidal soap; rotate with pyrethrin if pressure is high (label rates).",
+      "hi": "नीम का तेल या कीटनाशी साबुन; दबाव अधिक होने पर पाइरेथ्रिन का प्रयोग करें।",
+      "pa": "ਨੀਮ ਦਾ ਤੇਲ ਜਾਂ ਕੀਟਨਾਸ਼ਕ ਸਾਬਣ; ਦਬਾਅ ਵੱਧ ਹੋਵੇ ਤਾਂ ਪਾਇਰੇਥਰਿਨ ਵਰਤੋ।"
+    }
+  },
+  "beetles": {
+    "treatment": {
+      "en": "Hand-pick adults at dawn; use row covers early in the season.",
+      "hi": "भोर में वयस्क कीड़ों को हाथ से हटाएं; मौसम की शुरुआत में रो कवर का उपयोग करें।",
+      "pa": "ਸਵੇਰੇ ਵਡੇ ਕੀੜੇ ਹੱਥ ਨਾਲ ਹਟਾਓ; ਮੌਸਮ ਦੀ ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਰੋ ਕਵਰ ਵਰਤੋ।"
+    },
+    "pesticide": {
+      "en": "Spinosad or Beauveria bassiana where labeled for chewing beetles.",
+      "hi": "लेबल अनुसार स्पिनोसैड या ब्यूवेरिया बासियाना का प्रयोग करें।",
+      "pa": "ਲੇਬਲ ਅਨੁਸਾਰ ਸਪਾਈਨੋਸੈਡ ਜਾਂ ਬੀਵੇਰੀਆ ਬਾਸੀਆਨਾ ਵਰਤੋ।"
+    }
+  },
+  "caterpillars": {
+    "treatment": {
+      "en": "Remove egg clusters; apply Bt (Bacillus thuringiensis) for young larvae.",
+      "hi": "अंडे के समूह हटाएं; युवा लार्वा के लिए Bt (बैसिलस थुरिंजिएन्सिस) का प्रयोग करें।",
+      "pa": "ਅੰਡਿਆਂ ਦੇ ਝੁੰਡ ਹਟਾਓ; ਨੌਜਵਾਨ ਲਾਰਵਾ ਲਈ Bt (ਬੈਸਿਲਸ ਥੁਰਿੰਜੀਐਂਸਿਸ) ਵਰਤੋ।"
+    },
+    "pesticide": {
+      "en": "Bt-based sprays or selective larvicides per local extension guidance.",
+      "hi": "स्थानीय विस्तार सेवा के अनुसार Bt आधारित स्प्रे या चयनात्मक लार्विसाइड।",
+      "pa": "ਸਥਾਨਕ ਐਕਸਟੈਂਸ਼ਨ ਹਦਾਇਤ ਅਨੁਸਾਰ Bt ਅਧਾਰਤ ਸਪਰੇ ਜਾਂ ਚੋਣਵੇਂ ਲਾਰਵੀਸਾਈਡ।"
+    }
+  },
+  "none": {
+    "treatment": {
+      "en": "No specific pest pattern flagged — continue regular monitoring.",
+      "hi": "कोई विशिष्ट कीट पैटर्न नहीं मिला — नियमित निगरानी जारी रखें।",
+      "pa": "ਕੋਈ ਖਾਸ ਕੀੜਾ ਪੈਟਰਨ ਨਹੀਂ — ਨਿਯਮਤ ਨਿਗਰਾਨੀ ਜਾਰੀ ਰੱਖੋ।"
+    },
+    "pesticide": {
+      "en": "Avoid unnecessary sprays; scout weekly and treat only on threshold.",
+      "hi": "अनावश्यक छिड़काव से बचें; साप्ताहिक जांच करें और केवल सीमा पर उपचार करें।",
+      "pa": "ਗੈਰ-ਲੋੜੀਂਦੇ ਛਿੜਕਾਅ ਤੋਂ ਬਚੋ; ਹਫਤਾਵਾਰੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਸਿਰਫ ਥ੍ਰੈਸ਼ਹੋਲਡ ਤੇ ਇਲਾਜ ਕਰੋ।"
+    }
+  }
+}

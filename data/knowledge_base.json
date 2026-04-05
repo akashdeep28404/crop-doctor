@@ -1,0 +1,87 @@
+{
+  "Early Blight": {
+    "treatment": {
+      "en": "Remove infected leaves and spray copper-based fungicide every 7-10 days.",
+      "hi": "संक्रमित पत्तियां हटाएं और हर 7-10 दिन में कॉपर आधारित फफूंदनाशी का छिड़काव करें।",
+      "pa": "ਸੰਕਰਮਿਤ ਪੱਤੇ ਹਟਾਓ ਅਤੇ ਹਰ 7-10 ਦਿਨਾਂ ਵਿੱਚ ਕਾਪਰ ਅਧਾਰਤ ਫਫੂੰਦਨਾਸ਼ਕ ਦਾ ਛਿੜਕਾਅ ਕਰੋ।"
+    },
+    "pesticide": {
+      "en": "Mancozeb or Chlorothalonil as per recommended dose.",
+      "hi": "अनुशंसित मात्रा के अनुसार मैनकोजेब या क्लोरोथालोनिल का प्रयोग करें।",
+      "pa": "ਸਿਫ਼ਾਰਸ਼ੀ ਮਾਤਰਾ ਅਨੁਸਾਰ ਮੈਨਕੋਜ਼ੇਬ ਜਾਂ ਕਲੋਰੋਥੈਲੋਨਿਲ ਵਰਤੋ।"
+    },
+    "prevention": {
+      "en": "Use disease-free seeds and avoid overhead irrigation.",
+      "hi": "रोग-मुक्त बीज उपयोग करें और ऊपर से सिंचाई से बचें।",
+      "pa": "ਰੋਗ-ਰਹਿਤ ਬੀਜ ਵਰਤੋ ਅਤੇ ਉੱਪਰੋਂ ਪਾਣੀ ਦੇਣ ਤੋਂ ਬਚੋ।"
+    }
+  },
+  "Late Blight": {
+    "treatment": {
+      "en": "Apply systemic fungicides immediately and remove heavily infected plants.",
+      "hi": "तुरंत प्रणालीगत फफूंदनाशी लगाएं और अधिक संक्रमित पौधों को हटाएं।",
+      "pa": "ਤੁਰੰਤ ਸਿਸਟਮਿਕ ਫਫੂੰਦਨਾਸ਼ਕ ਲਗਾਓ ਅਤੇ ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਬੂਟੇ ਹਟਾਓ।"
+    },
+    "pesticide": {
+      "en": "Metalaxyl + Mancozeb mixture under agronomist guidance.",
+      "hi": "कृषि विशेषज्ञ की सलाह अनुसार मेटालेक्सिल + मैनकोजेब मिश्रण का प्रयोग करें।",
+      "pa": "ਖੇਤੀ ਮਾਹਿਰ ਦੀ ਸਲਾਹ ਨਾਲ ਮੈਟਾਲੈਕਸਿਲ + ਮੈਨਕੋਜ਼ੇਬ ਮਿਸ਼ਰਣ ਵਰਤੋ।"
+    },
+    "prevention": {
+      "en": "Maintain field drainage and avoid prolonged leaf wetness.",
+      "hi": "खेत में जल निकासी बनाए रखें और पत्तियों को लंबे समय तक गीला न रहने दें।",
+      "pa": "ਖੇਤ ਵਿੱਚ ਨਿਕਾਸ ਠੀਕ ਰੱਖੋ ਅਤੇ ਪੱਤਿਆਂ ਨੂੰ ਲੰਮਾ ਸਮਾਂ ਗਿੱਲਾ ਨਾ ਰਹਿਣ ਦਿਓ।"
+    }
+  },
+  "Leaf Mold": {
+    "treatment": {
+      "en": "Prune affected leaves and use targeted foliar fungicide.",
+      "hi": "प्रभावित पत्तियां काटें और लक्षित पर्णीय फफूंदनाशी का उपयोग करें।",
+      "pa": "ਪ੍ਰਭਾਵਿਤ ਪੱਤੇ ਕੱਟੋ ਅਤੇ ਟਾਰਗੇਟਿਡ ਫੋਲੀਅਰ ਫਫੂੰਦਨਾਸ਼ਕ ਵਰਤੋ।"
+    },
+    "pesticide": {
+      "en": "Use chlorothalonil or copper oxychloride sprays as labeled.",
+      "hi": "लेबल निर्देशानुसार क्लोरोथालोनिल या कॉपर ऑक्सीक्लोराइड स्प्रे करें।",
+      "pa": "ਲੇਬਲ ਹਦਾਇਤਾਂ ਅਨੁਸਾਰ ਕਲੋਰੋਥੈਲੋਨਿਲ ਜਾਂ ਕਾਪਰ ਆਕਸੀਕਲੋਰਾਈਡ ਛਿੜਕੋ।"
+    },
+    "prevention": {
+      "en": "Improve greenhouse ventilation and avoid dense planting.",
+      "hi": "ग्रीनहाउस में वेंटिलेशन बढ़ाएं और घनी रोपाई से बचें।",
+      "pa": "ਗ੍ਰੀਨਹਾਊਸ ਵਿੱਚ ਹਵਾ ਪ੍ਰਵਾਹ ਵਧਾਓ ਅਤੇ ਘਣੀ ਰੋਪਾਈ ਤੋਂ ਬਚੋ।"
+    }
+  },
+  "Bacterial Spot": {
+    "treatment": {
+      "en": "Remove infected material and apply copper bactericide.",
+      "hi": "संक्रमित भाग हटाएं और कॉपर आधारित बैक्टीरिसाइड का प्रयोग करें।",
+      "pa": "ਸੰਕਰਮਿਤ ਹਿੱਸੇ ਹਟਾਓ ਅਤੇ ਕਾਪਰ ਅਧਾਰਤ ਬੈਕਟੀਰੀਸਾਇਡ ਵਰਤੋ।"
+    },
+    "pesticide": {
+      "en": "Copper hydroxide or copper oxychloride with sticker-spreader.",
+      "hi": "कॉपर हाइड्रॉक्साइड या कॉपर ऑक्सीक्लोराइड का स्टिकर-स्प्रेडर के साथ उपयोग करें।",
+      "pa": "ਕਾਪਰ ਹਾਈਡਰਾਕਸਾਈਡ ਜਾਂ ਕਾਪਰ ਆਕਸੀਕਲੋਰਾਈਡ ਨੂੰ ਸਟਿਕਰ-ਸਪ੍ਰੈਡਰ ਨਾਲ ਵਰਤੋ।"
+    },
+    "prevention": {
+      "en": "Avoid handling wet plants and rotate with non-host crops.",
+      "hi": "गीले पौधों को छूने से बचें और गैर-होस्ट फसलों के साथ फसल चक्र अपनाएं।",
+      "pa": "ਗਿੱਲੇ ਬੂਟਿਆਂ ਨੂੰ ਹੱਥ ਨਾ ਲਗਾਓ ਅਤੇ ਗੈਰ-ਹੋਸਟ ਫਸਲਾਂ ਨਾਲ ਫਸਲ ਚੱਕਰ ਕਰੋ।"
+    }
+  },
+  "Healthy": {
+    "treatment": {
+      "en": "No disease detected. Continue standard crop management.",
+      "hi": "कोई रोग नहीं मिला। सामान्य फसल प्रबंधन जारी रखें।",
+      "pa": "ਕੋਈ ਰੋਗ ਨਹੀਂ ਮਿਲਿਆ। ਆਮ ਫਸਲ ਪ੍ਰਬੰਧਨ ਜਾਰੀ ਰੱਖੋ।"
+    },
+    "pesticide": {
+      "en": "No pesticide needed right now.",
+      "hi": "इस समय किसी कीटनाशी की आवश्यकता नहीं है।",
+      "pa": "ਇਸ ਵੇਲੇ ਕਿਸੇ ਕੀਟਨਾਸ਼ਕ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।"
+    },
+    "prevention": {
+      "en": "Monitor field weekly and maintain balanced nutrition.",
+      "hi": "साप्ताहिक निगरानी करें और संतुलित पोषण बनाए रखें।",
+      "pa": "ਹਫ਼ਤਾਵਾਰ ਨਿਗਰਾਨੀ ਕਰੋ ਅਤੇ ਸੰਤੁਲਿਤ ਪੋਸ਼ਣ ਬਣਾਈ ਰੱਖੋ।"
+    }
+  }
+}
